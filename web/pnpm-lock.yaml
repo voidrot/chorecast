@@ -194,11 +194,11 @@ importers:
         specifier: ^2.6.4
         version: 2.6.6
       '@dicebear/core':
-        specifier: 10.7.0
-        version: 10.7.0
+        specifier: 11.2.0
+        version: 11.2.0
       '@dicebear/pixel-art':
         specifier: 9.4.3
-        version: 9.4.3(@dicebear/core@10.7.0)
+        version: 9.4.3(@dicebear/core@11.2.0)
       '@pinia/testing':
         specifier: ^2.0.2
         version: 2.0.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@7.0.2)(vue@3.5.45(typescript@7.0.2)))
@@ -409,8 +409,8 @@ packages:
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
     engines: {node: '>=20.19.0'}
 
-  '@dicebear/core@10.7.0':
-    resolution: {integrity: sha512-JUOzKOd8RUByJJo8ZL+C7YE/pvEsWewfpbWUmR8OIQZWv/PvUQHnohdevySC3icyyxe6EIU/8B/rQgA42us1QA==}
+  '@dicebear/core@11.2.0':
+    resolution: {integrity: sha512-OTZ6eDe+UZy1tK8D2a1vU+f2v4haua6hZ1NexDgBrVxSC6zsd17imnMKM8n05b90E2sXFW9WkqbSKV1Dmyx/aA==}
     engines: {node: '>=22.0.0'}
 
   '@dicebear/pixel-art@9.4.3':
@@ -1885,11 +1885,11 @@ snapshots:
 
   '@csstools/css-tokenizer@4.0.2': {}
 
-  '@dicebear/core@10.7.0': {}
+  '@dicebear/core@11.2.0': {}
 
-  '@dicebear/pixel-art@9.4.3(@dicebear/core@10.7.0)':
+  '@dicebear/pixel-art@9.4.3(@dicebear/core@11.2.0)':
     dependencies:
-      '@dicebear/core': 10.7.0
+      '@dicebear/core': 11.2.0
 
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
