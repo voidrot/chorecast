@@ -194,11 +194,11 @@ importers:
         specifier: ^2.6.4
         version: 2.6.6
       '@dicebear/core':
-        specifier: 10.7.0
-        version: 10.7.0
+        specifier: 11.2.1
+        version: 11.2.1
       '@dicebear/pixel-art':
         specifier: 9.4.3
-        version: 9.4.3(@dicebear/core@10.7.0)
+        version: 9.4.3(@dicebear/core@11.2.1)
       '@pinia/testing':
         specifier: ^2.0.2
         version: 2.0.2(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@7.0.2)(vue@3.5.45(typescript@7.0.2)))
@@ -409,8 +409,8 @@ packages:
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
     engines: {node: '>=20.19.0'}
 
-  '@dicebear/core@10.7.0':
-    resolution: {integrity: sha512-JUOzKOd8RUByJJo8ZL+C7YE/pvEsWewfpbWUmR8OIQZWv/PvUQHnohdevySC3icyyxe6EIU/8B/rQgA42us1QA==}
+  '@dicebear/core@11.2.1':
+    resolution: {integrity: sha512-1Y2stXecpOYSn1JwUDi/2RD6YvBF6w83LZlv9vGDNP989cRCCuKo3p8G9Nyn7QWfYfXF4H6BoRsqgdscZhTFOg==}
     engines: {node: '>=22.0.0'}
 
   '@dicebear/pixel-art@9.4.3':
@@ -1138,6 +1138,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
@@ -1885,11 +1886,11 @@ snapshots:
 
   '@csstools/css-tokenizer@4.0.2': {}
 
-  '@dicebear/core@10.7.0': {}
+  '@dicebear/core@11.2.1': {}
 
-  '@dicebear/pixel-art@9.4.3(@dicebear/core@10.7.0)':
+  '@dicebear/pixel-art@9.4.3(@dicebear/core@11.2.1)':
     dependencies:
-      '@dicebear/core': 10.7.0
+      '@dicebear/core': 11.2.1
 
   '@emnapi/core@2.0.0-beta.2':
     dependencies:
