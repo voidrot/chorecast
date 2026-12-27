@@ -24,7 +24,7 @@ RUN CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath \
       -o /out/chorecast ./cmd/chorecast \
  && mkdir -p /out/data
 
-FROM alpine:3.24 AS media
+FROM alpine:3.25 AS media
 RUN apk add --no-cache ffmpeg ca-certificates \
  && adduser -D -H -u 65532 nonroot \
  && mkdir /data && chown 65532:65532 /data
